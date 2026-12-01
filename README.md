@@ -180,3 +180,5 @@ Gallery 以活動封面進入 Event 頁面，可觀看精選照片、播放影�
 照片牆使用縮圖；點開照片後直接讀取 Media URL，並提供原始尺寸連結，避免再次縮圖。Media URL 應指向原始解析度的瀏覽版本；原始 HEIC 等檔案留在私人素材庫。活動影片另列一區，不放入照片雜誌；只有影片的相簿不設定 MagazineManifestURL。雜誌頁面建議使用 A4 300 dpi 圖片，點選頁面可放大閱讀，PDF 可附活動影片連結。
 
 歷史素材未能確認日期時，Dates / Date 留空，公開頁面顯示「日期待確認」；Event 的 Term 可留空，但指定時仍必須連到已公開的屆期。跨日期主題合輯可用 DateLabel 明列各次日期，避免暗示連續多日活動。雜誌載入失敗不會阻止照片與影片顯示。只上傳已確認的公開衍生檔；原檔及私人素材保留於網站儲存庫以外。
+
+<!-- Preview deployment check for the MCG GitHub handover. -->
